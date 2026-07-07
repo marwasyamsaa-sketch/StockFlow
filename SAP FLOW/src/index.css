@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #f8fafc;
+    --bg-secondary: #ffffff;
+    --text-primary: #111827;
+    --text-secondary: #4b5563;
+    --border-color: #e5e7eb;
+    
+    /* Requested Erajaya Colors */
+    --purple: #7c3aed; /* Purple 600 */
+    --purple-hover: #6d28d9;
+    --blue: #2563eb; /* Blue 600 */
+    --blue-hover: #1d4ed8;
+    --yellow: #eab308; /* Yellow 500 */
+    --yellow-hover: #ca8a04;
+    --red: #ef4444; /* Erafone Red */
+    --red-hover: #dc2626;
+    --white: #ffffff;
+    
+    --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.05), 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+  }
+
+  [data-theme="dark"] {
+    --bg-primary: #0f172a; /* Slate 900 */
+    --bg-secondary: #1e293b; /* Slate 800 */
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --border-color: #334155;
+    
+    --purple: #a78bfa; /* Purple 400 */
+    --purple-hover: #c084fc;
+    --blue: #60a5fa; /* Blue 400 */
+    --blue-hover: #93c5fd;
+    --yellow: #facc15; /* Yellow 400 */
+    --yellow-hover: #fde047;
+    --red: #f87171; /* Red 400 */
+    --red-hover: #fca5a5;
+    --white: #1e293b; /* Dark card color */
+    
+    --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2), 0 2px 4px -1px rgba(0, 0, 0, 0.1);
+  }
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  margin: 0;
+}
+
+/* Custom styles for printing */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
